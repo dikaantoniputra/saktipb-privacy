@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penghapusan Akun - SAKTIPB</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; max-width: 800px; margin: 0 auto; padding: 24px; color: #1a1a2e; background: #fafafa; }
+        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        h1 { color: #0f172a; font-size: 2rem; margin-bottom: 8px; border-bottom: 3px solid #dc2626; padding-bottom: 12px; }
+        .meta { color: #64748b; font-size: 0.95rem; margin-bottom: 32px; }
+        h2 { color: #1e293b; font-size: 1.3rem; margin-top: 32px; margin-bottom: 12px; padding-left: 12px; border-left: 4px solid #2563eb; }
+        p { margin-bottom: 16px; text-align: justify; }
+        ul { margin: 12px 0 16px 24px; }
+        li { margin-bottom: 8px; }
+        a { color: #2563eb; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .step-box { background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 20px; margin: 16px 0; }
+        .step-box h3 { margin-top: 0; color: #92400e; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        .data-table th, .data-table td { border: 1px solid #e2e8f0; padding: 12px; text-align: left; }
+        .data-table th { background: #f1f5f9; color: #1e293b; }
+        .data-table tr:nth-child(even) { background: #f8fafc; }
+        .badge-deleted { background: #dcfce7; color: #166534; padding: 4px 10px; border-radius: 9999px; font-size: 0.85rem; }
+        .badge-retained { background: #fef3c7; color: #92400e; padding: 4px 10px; border-radius: 9999px; font-size: 0.85rem; }
+        .contact-box { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 20px; margin-top: 24px; }
+        .contact-box h3 { margin-top: 0; color: #1e40af; }
+        footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e2e8f0; color: #64748b; font-size: 0.9rem; text-align: center; }
+        @media (max-width: 600px) { .container { padding: 20px; } h1 { font-size: 1.5rem; } .data-table { font-size: 0.9rem; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Permintaan Penghapusan Akun & Data - SAKTIPB</h1>
+        <p class="meta"><strong>Terakhir diperbarui:</strong> 11 Desember 2024 &nbsp;|&nbsp; <strong>Versi:</strong> 1.0</p>
+
+        <h2>1. Cara Meminta Penghapusan Akun</h2>
+        <p>Pengguna SAKTIPB dapat meminta penghapusan akun dan data terkait dengan mengikuti langkah berikut:</p>
+
+        <div class="step-box">
+            <h3>📧 Via Email (Direkomendasikan)</h3>
+            <ol>
+                <li>Kirim email ke: <strong><a href="mailto:dikaantoniputra@gmail.com">dikaantoniputra@gmail.com</a></strong></li>
+                <li>Subjek: <code>Permintaan Penghapusan Akun SAKTIPB - [Nama/NIP]</code></li>
+                <li>Sertakan di body email:
+                    <ul>
+                        <li>Nama lengkap</li>
+                        <li>NIP (jika pegawai)</li>
+                        <li>Email yang terdaftar di aplikasi</li>
+                        <li>OPD/Unit kerja</li>
+                        <li>Alasan penghapusan (opsional)</li>
+                    </ul>
+                </li>
+                <li>Tim kami akan memproses dalam <strong>maksimal 14 hari kerja</strong> dan membalas konfirmasi</li>
+            </ol>
+        </div>
+
+        <div class="step-box">
+            <h3>📱 Via WhatsApp (Alternatif)</h3>
+            <p>Kirim pesan ke: <strong><a href="https://wa.me/6281234567890">+62 812-3456-7890</a></strong> dengan format:<br>
+            <code>HAPUS AKUN SAKTIPB\nNama: [Nama]\nNIP: [NIP]\nEmail: [Email]\nOPD: [OPD]</code>
+            </p>
+        </div>
+
+        <h2>2. Data yang Akan Dihapus vs Disimpan</h2>
+        <p>Sesuai regulasi keuangan pemerintahan (UU APBD, PP 71/2010, Peraturan BPKP), sebagian data <strong>wajib disimpan</strong> untuk keperluan audit & arsip.</p>
+
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Kategori Data</th>
+                    <th>Status</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Kredensial Login (email, password hash, token sesi)</td>
+                    <td><span class="badge-deleted">DIHAPUS</span></td>
+                    <td>Dihapus sepenuhnya saat akun dihapus</td>
+                </tr>
+                <tr>
+                    <td>Profil Pengguna (nama, NIP, jabatan, OPD, no. WA)</td>
+                    <td><span class="badge-deleted">DIHAPUS</span></td>
+                    <td>Dihapus dari database aplikasi</td>
+                </tr>
+                <tr>
+                    <td>Log Aktivitas & Crash Reports (anonim)</td>
+                    <td><span class="badge-deleted">DIHAPUS</span></td>
+                    <td>Dihapus / di-anonimkan</td>
+                </tr>
+                <tr>
+                    <td><strong>Data Laporan Keuangan (Realisasi, SP2D, LPJ, Pagu)</strong></td>
+                    <td><span class="badge-retained">DISIMPAN*</span></td>
+                    <td><strong>Wajib disimpan</strong> per regulasi arsip keuangan daerah (min. 5-10 tahun). Data ini bukan milik pribadi user, melainkan milik OPD/Pemerintah.</td>
+                </tr>
+                <tr>
+                    <td><strong>Log Verifikasi & Persetujuan (Audit Trail)</strong></td>
+                    <td><span class="badge-retained">DISIMPAN*</span></td>
+                    <td><strong>Wajib disimpan</strong> untuk keperluan audit BPK/BPKP/Inspektorat. Mencatat siapa yang verifikasi/approve kapan.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p><strong>*Catatan:</strong> Data yang "disimpan" bukan data pribadi yang identifikasi user (PII), melainkan data transaksional keuangan & audit trail yang sudah di-pseudonimisasi (NIP diganti kode internal) untuk kepentingan hukum.</p>
+
+        <h2>3. Masa Retensi Data yang Disimpan</h2>
+        <ul>
+            <li><strong>Data keuangan (Realisasi, SP2D, LPJ):</strong> 10 tahun (sesuai UU No. 43/2009 tentang Arsip & PP 71/2010)</li>
+            <li><strong>Audit trail verifikasi:</strong> 10 tahun (standar BPKP/Inspektorat)</li>
+            <li><strong>Log sistem (anonim):</strong> 2 tahun</li>
+        </ul>
+
+        <h2>4. Hak Anda</h2>
+        <ul>
+            <li>Meminta akses/salinan data pribadi Anda (Right of Access)</li>
+            <li>Meminta koreksi data tidak akurat (Right to Rectification)</li>
+            <li>Meminta pembatasan pemrosesan (Right to Restriction)</li>
+            <li>Keberatan pemrosesan (Right to Object) — kecuali yang wajib per undang-undang</li>
+        </ul>
+        <p>Semua permintaan dikirim ke email/WA di atas.</p>
+
+        <div class="contact-box">
+            <h3>Kontak Data Protection Officer (DPO)</h3>
+            <p><strong>Email:</strong> <a href="mailto:dikaantoniputra@gmail.com">dikaantoniputra@gmail.com</a></p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+            <p><strong>Alamat:</strong> Kantor Bupati Pegunungan Bintang, Jl. Raya Tanah Merah, Kec. Oksibil, Kab. Pegunungan Bintang, Papua Pegunungan 99452</p>
+            <p><strong>Waktu Proses:</strong> Maksimal 14 hari kerja sejak permintaan lengkap diterima</p>
+        </div>
+
+        <footer>
+            © 2024 Pemerintah Kabupaten Pegunungan Bintang — SAKTIPB v1.2.0+<br>
+            Halaman ini memenuhi kebijakan Google Play Data Safety "Delete Account URL"
+        </footer>
+    </div>
+</body>
+</html>
